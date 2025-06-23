@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ArcTool", "ArcTool\ArcTool.csproj", "{DCE4EAFB-B83C-4560-8D85-68CFEA40CD0D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ScriptTool", "ScriptTool\ScriptTool.csproj", "{D8E295D3-85A1-4858-AD8E-0B865753FF5E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCE4EAFB-B83C-4560-8D85-68CFEA40CD0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCE4EAFB-B83C-4560-8D85-68CFEA40CD0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCE4EAFB-B83C-4560-8D85-68CFEA40CD0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCE4EAFB-B83C-4560-8D85-68CFEA40CD0D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8E295D3-85A1-4858-AD8E-0B865753FF5E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8E295D3-85A1-4858-AD8E-0B865753FF5E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8E295D3-85A1-4858-AD8E-0B865753FF5E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8E295D3-85A1-4858-AD8E-0B865753FF5E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0C72D4DE-695F-4C9A-8559-890C03F0CF2E}
+	EndGlobalSection
+EndGlobal
